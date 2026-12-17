@@ -1,0 +1,26 @@
+{
+  "items": [
+    {
+      "title": "Foto da praça em dia de feira",
+      "year": 1932,
+      "place": "Praça Matriz",
+      "type": "photo",
+      "condition": "fading",
+      "significance": 8.5,
+      "fragility": 7.9,
+      "provenance": 5.5,
+      "digitized": false
+    },
+    {
+      "title": "Livro de atas da escola",
+      "year": 1910,
+      "place": "Escola Central",
+      "type": "document",
+      "condition": "fragile binding",
+      "significance": 7.9,
+      "fragility": 8.4,
+      "provenance": 6.2,
+      "digitized": false
+    }
+  ]
+}
